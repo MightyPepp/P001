@@ -1,0 +1,7 @@
+*.crt
+*.env
+*.key
+*.csr
+*.srl
+self_signed/
+.vscode/
